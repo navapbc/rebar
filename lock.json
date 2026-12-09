@@ -1,1 +1,1 @@
-{"completed_at":"2026-12-09T17:36:47Z","degraded":null,"environment_id":"reconciler","failure_kind":null,"lock_fence":7,"outcome":"success","outcome_tally":null,"pass_id":"2026-12-09T17-31-08","schema_version":2}
+{"completed_at":"2026-12-09T18:38:25Z","degraded":null,"environment_id":"reconciler","failure_kind":null,"lock_fence":5,"outcome":"success","outcome_tally":null,"pass_id":"2026-12-09T18-33-59","schema_version":2}
