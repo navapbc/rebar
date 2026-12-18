@@ -1,12 +1,12 @@
 {
-  "completed_at": "2026-12-17T23:31:54Z",
+  "completed_at": "2026-12-18T00:45:53Z",
   "degraded": null,
   "environment_id": "reconciler",
   "failure_kind": null,
-  "lock_fence": 4,
+  "lock_fence": 3,
   "outcome": "success",
   "outcome_tally": null,
-  "pass_id": "2026-12-17T23-29-01",
+  "pass_id": "2026-12-18T00-43-10",
   "process_exit_code": 0,
   "schema_version": 2
 }
