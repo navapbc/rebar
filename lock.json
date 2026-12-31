@@ -1,1 +1,1 @@
-{"fence": 2, "heartbeat_ns": 1798702238004808700, "holder": "2026-12-31T07-29-13", "lease_secs": 120.0}
+{"fence": 3, "heartbeat_ns": 1798702271128064304, "holder": "", "lease_secs": 1, "released": true}
